@@ -2,7 +2,7 @@ Welcome to the ontoGrapher wiki!
 
 ## Installation
 This section is intended for anyone who wants to try ontoGrapher out or intends to deploy it.
-* [Running ontoGrapher locally](Running%20ontoGrapher%20locally.md)
+* [Running ontoGrapher locally](Running-ontoGrapher-locally)
 * [Deploying ontoGrapher](Deploying%20ontoGrapher.md)
 ## User manual
 This section is for people who wish to create projects in ontoGrapher. 
