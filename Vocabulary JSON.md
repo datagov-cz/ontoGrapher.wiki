@@ -1,4 +1,4 @@
-As described in [Local Files](Local%20files.md), the component is able to load vocabularies based on JSON filed located by an URL. This article describes the format that you need to follow for this JSON file.
+As described in [Local Files](Local-files), the component is able to load vocabularies based on JSON filed located by an URL. This article describes the format that you need to follow for this JSON file.
 
 The object consists of individual vocabularies, which are represented by key : value, where the key is the name of the vocabulary and the value is another object with data describing the vocabulary. For example:
 

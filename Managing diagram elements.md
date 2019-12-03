@@ -1,4 +1,4 @@
-You can manage elements (Relationships, Classes, Cardinalities, Attribute Types, Constraints, Languages) from within the component itself. Click on the "Settings" submenu on the Menu panel to access modal dialogues allowing you to delete, add, and see the elements. **Note: the [lockSettings](Starting%20options.md) option must not be true.**
+You can manage elements (Relationships, Classes, Cardinalities, Attribute Types, Constraints, Languages) from within the component itself. Click on the "Settings" submenu on the Menu panel to access modal dialogues allowing you to delete, add, and see the elements. **Note: the [lockSettings](Starting-options) option must not be true.**
 
 ## Import & Export settings
 

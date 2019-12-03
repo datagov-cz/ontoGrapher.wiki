@@ -9,6 +9,6 @@ To install the component locally, first clone the desired repository into a fold
 #### Note on browser security
 By default, the component pulls information from remote URL sources. This may be blocked by your browser's security policy, therefore you need to make sure that any CORS policy is disabled. [Tutorial for disabling CORS in Chrome](https://stackoverflow.com/questions/3102819/disable-same-origin-policy-in-chrome) 
 #### Starting options
-The component can be configured by various means. For more details, see [Starting options](Starting%20options.md) or [Local files](Local%20files.md).
+The component can be configured by various means. For more details, see [Starting options](Starting-options) or [Local files](Local-files).
 ## Troubleshooting
 * If `npm install` does not work, try running `npm install --global --production windows-build-tools` beforehand.

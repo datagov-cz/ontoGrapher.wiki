@@ -7,9 +7,9 @@ In this folder are files that control the strings displayed throughout the compo
 This file contains default settings for the component. There are several entries:
 * selectedLink: which relationship is to be selected at component start.
 * language: the selected language with which the component starts.
-* classSourceIRI, classIRI, relationshipSourceIRI, relationshipIRI: same as loadClasses, classIRI, loadRelationships, relationshipIRI in [Starting options](Starting%20options.md).
+* classSourceIRI, classIRI, relationshipSourceIRI, relationshipIRI: same as loadClasses, classIRI, loadRelationships, relationshipIRI in [Starting options](Starting-options).
 * offset: at which coordinates does the canvas viewport start.
-* defaultVocabularies: URL of the [vocabulary JSON file](Vocabulary%20JSON.md).
+* defaultVocabularies: URL of the [vocabulary JSON file](Vocabulary-JSON).
 
 ## variables
 Describes the various pools of objects (attribute types, stereotypes, relationships, languages, cardinalities, relationship arrows...) available throughout the app. These pools are described within the file itself.
