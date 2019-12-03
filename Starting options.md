@@ -1,0 +1,13 @@
+There are various options (or "props" in React terminology) that allow you to modify the behavior of ontoGrapher.
+
+| Name                    | Accepts                  | Description                                                                                                                                              |
+|-------------------------|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| loadProject             | JSON saved project       | Performs the same function as File->Load Project...                                                                                                      |
+| readOnly                | boolean                  | Determines whether the project is in Read Only mode. Here, the element panel only shows diagrams and instances can be moved, but not edited nor deleted. |
+| loadSettings            | XMI settings in string   | Uses the XMI string to load default settings. For more information, see Managing diagram elements.                                                                            |
+| loadClasses             | URL of .ttl file         | Retrieves classes of type classIRI from the .ttl source.                                                                                                 |
+| loadRelationships       | URL of .ttl file         | Retrieves relationships of type relationshipIRI from the .ttl source.                                                                                    |
+| classIRI                | IRI of class type        | The type to use for retrieval of classes.                                                                                                                |
+| relationshipIRI         | IRI of relationship type | The type to use for retrieval of relationships.                                                                                                          |
+| loadDefaultVocabularies | boolean                  | If set to true, the IRI at the Defaults.js file is accessed. For more information, see Local files.                                                             |
+| lockConfig              | boolean                  | Whether the Settings menu panel option is visible or not. If true, the option is disabled.                                                               |
