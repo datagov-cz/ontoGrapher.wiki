@@ -1,4 +1,4 @@
-Diagrams are instances of visualizations of the connections between classes and are the largest point of interaction in the component. Their management can be accessed by the fourth tab (D) in the element panel.
+Diagrams are instances of visualizations of the connections between classes and are the largest point of interaction in the component. Their management can be accessed by the fourth tab (🖼) in the element panel.
 
 ## Management
 The management modal dialogue is opened by clicking the "Manage" button in the tab. From here, you can create new diagrams or delete existing ones.
