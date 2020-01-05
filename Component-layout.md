@@ -8,14 +8,14 @@ The component's basic layout is partitioned into four main sections:
 The element panel stores four kinds of project elements on four tabs:
 * [⬜], or classes.
 * [➡], or relationships.
-* [P&M], or packages and models.
-* [D], or diagrams.
+* [📦], or packages and models.
+* [🖼], or diagrams.
 #### Classes
-These classes are objects that are not yet instatiated in the project, but are available for creating new project classes. Drag them onto the canvas to create a new class of the desired type in the root package.
+These classes are objects that are not yet instantiated in the project, but are available for creating new project classes. Drag them onto the canvas to create a new class of the desired type in the root package.
 #### Relationships
 These are relationships available to the user in order to connect various classes together. To use them, click on the desired relationship to activate it, then drag from one port to another to create the relationship.
 #### Packages and models
-Here, the user can see the imported and created packages and models as well as manage them. For more information, se [Package management](Package-management).
+Here, the user can see the imported and created packages and models as well as manage them. For more information, see [Package management](Package-management).
 #### Diagrams
 Here are the project's diagrams and controls to create, delete and switch between them. For more information, see [Diagram management](Diagram-management).
 ## Menu panel
