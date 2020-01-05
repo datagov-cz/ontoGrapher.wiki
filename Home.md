@@ -19,3 +19,4 @@ This section is for administrators or deployers who want to customize ontoGraphe
 * [Managing diagram elements](Managing-diagram-elements)
 * [OCL constraints](OCL-constraints)
 * [Vocabulary JSON](Vocabulary-JSON)
+* [Internal data structure](Internal-data-structure)
