@@ -1,4 +1,4 @@
-Packages are collections of instances that are created by the user. Their management can be accessed on the third tab (P&M) on the element panel.
+Packages are collections of instances that are created by the user. Their management can be accessed on the third tab (📦) on the element panel.
 
 ## Adding and removing packages
 Adding and removing can be done by hitting the "Add" or "Remove" Button. Adding bring up a modal dialogue; removing removes the currently selected package.
