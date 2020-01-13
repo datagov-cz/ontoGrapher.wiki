@@ -19,13 +19,13 @@ The value has the following entries:
 * propertyIRI: IRI of the property that determines whether the resource belongs to the vocabulary. Is used in the query as `?resource <propertyIRI> <sourceIRI>`.
 * labelIRI: IRI of the property that describes the label of the resource.
 * definitionIRI: IRI of the property that describes the definition of the resource.
-* classIRI: Array of IRIs of the class types.
+* classIRI: Array of IRIs of the stereotypes.
 * relationshipIRI: Array of IRIs of the relationship types.
 * attributes: Describes attributes.
 
 #### Attributes
 
-The entry attributes describes attributes that are generated for all instances of classes on creation. The format of this entry is an array of objects:
+The entry attributes describes attributes that are generated for all instances on creation. The format of this entry is an array of objects:
 
 * name: The name of the attribute.
 * iri: IRI of the attribute.
