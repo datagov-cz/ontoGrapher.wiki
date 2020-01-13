@@ -1,4 +1,4 @@
-You can modify the instances of classes and the relationships between them by selecting the desired element. Doing so brings up the detail panel on the right, which allows you to change aspects of your selected element.
+You can modify instances and the relationships between them by selecting the desired element. Doing so brings up the detail panel on the right, which allows you to change aspects of your selected element.
  
  **Note that some values in the detail panel are dependent on the currently selected language. To change the current language, use the selector on right of the menu panel.**
 
