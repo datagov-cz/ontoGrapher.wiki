@@ -8,7 +8,7 @@ ontoGrapher is a diagram modeling component intended to communicate with various
 
 For more details on how to locate these components in ontoGrapher, see [Component layout](Component-layout). **For the purposes of disambiguation, uninstantiated stereotypes will be referred to as Stereotypes, whereas instances of stereotypes will be called Instances.**
 
-Stereotypes , relationships, and Modules are provided to you via component configuration. For more information, check out the Technical Details articles on the wiki.
+Stereotypes, relationships, and modules are provided to you via component configuration. For more information, check out the Technical Details articles on the wiki.
 
 A project is composed of packages and diagrams. Packages reflect the instances of stereotypes, whereas Diagrams visualize the arrangements of these instances and the connections between them. To name the project, select "Project name..." from the File submenu in the Menu panel.
 ## Creating instances
