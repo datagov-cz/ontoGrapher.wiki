@@ -1,1 +1,0 @@
-_In order to use this feature, ontoGrapher needs to convert the workspace to a new version. This is only done once, takes a couple of seconds, and does not delete any data in the database._
